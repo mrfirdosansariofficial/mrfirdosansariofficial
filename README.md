@@ -263,7 +263,7 @@ I like to keep the process clear. It helps everyone understand what is being bui
 
 ## **08 — LIVE GITHUB METRICS & ACTIVITY**
 
-The contribution dashboard below is generated from GitHub's contribution calendar. A GitHub automatically **every six hours**, and it can also be refreshed manually from the Actions tab.
+The contribution dashboard below is generated from GitHub's contribution calendar. A GitHub refresh automatically **every six hours**
 
 <div align="center">
 
