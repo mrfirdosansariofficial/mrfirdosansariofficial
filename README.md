@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF0A8,22:7BDAD1,48:69B7EE,74:A4A0EF,100:FFC98B&height=255&section=header&text=FIRDOS%20ANSARI&fontSize=56&fontColor=153E5B&fontAlignY=35&desc=TECHNOLOGY%20LEADER%20%7C%20SENIOR%20SOFTWARE%20ENGINEER&descSize=17&descColor=214E68&descAlignY=58&animation=fadeIn" alt="Firdos Ansari — professional engineering profile" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF0A8,22:7BDAD1,48:69B7EE,74:A4A0EF,100:FFC98B&height=255&section=header&text=MR.%20FIRDOS%20ANSARI&fontSize=56&fontColor=153E5B&fontAlignY=35&desc=TECHNOLOGY%20LEADER%20%7C%20SENIOR%20SOFTWARE%20ENGINEER&descSize=17&descColor=214E68&descAlignY=58&animation=fadeIn" alt="Mr. Firdos Ansari — professional engineering profile" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=700&color=147F9E&center=true&vCenter=true&width=900&lines=7.5%2B+YEARS+OF+PROFESSIONAL+EXPERIENCE;TECHNOLOGY+LEADERSHIP+%26+SYSTEM+DESIGN;AI+%26+FULL+STACK+ENGINEERING;WEB+%7C+MOBILE+%7C+BACKEND+%7C+CLOUD;FROM+IDEA+TO+PRODUCTION-READY+SOFTWARE" alt="Animated engineering headline" />
 
@@ -23,7 +23,7 @@
 
 ## **01 — A LITTLE ABOUT ME**
 
-Hi, I'm **Firdos Ansari**. I’m a **Technology Leader and Senior Software Engineer** with **7.5+ years of professional experience** across software development, technology operations, and digital product work.
+Hi, I'm **Mr Firdos Ansari**. I’m a **Technology Leader and Senior Software Engineer** with **7.5+ years of professional experience** across software development, technology operations, and digital product work.
 
 I enjoy taking an idea, understanding the problem behind it, and turning it into software people can actually use. My work spans **software architecture, full-stack development, mobile apps, backend systems, cloud infrastructure, and practical AI integration**.
 
@@ -273,7 +273,7 @@ The contribution dashboard below is generated from GitHub's contribution calenda
 
 </div>
 
-**Live profile views:** The profile-view counter at the top is a separate visitor counter and updates when the badge is requested. Contribution totals and streaks are recalculated by the scheduled GitHub Actions workflow.
+**Live profile views:** The profile-view counter at the top is a separate visitor counter and updates when the badge is requested. Contribution totals and streaks are recalculated by the scheduled GitHub
 
 ## **09 — CONTRIBUTION SNAKE**
 
@@ -299,7 +299,7 @@ If you have a product idea, a project to deliver, an existing application to imp
 
 ## © Copyright & Original Work
 
-**Copyright © 2026 Firdos Ansari. All Rights Reserved.**
+**Copyright © 2026 Mr. Firdos Ansari. All Rights Reserved.**
 
 The original portfolio content, custom visual composition,
 dashboard artwork and profile-specific design materials
