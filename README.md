@@ -29,6 +29,11 @@ I enjoy taking an idea, understanding the problem behind it, and turning it into
 
 I’m comfortable looking at both the bigger picture and the details that make a product dependable: how the system is structured, how the APIs behave, how data is handled, how the application performs, and how it will be maintained after launch.
 
+
+### How I approach leadership
+
+I try to work with a **leadership mindset**: take ownership of the outcome, make the technical direction clear, keep priorities practical, and communicate openly. I value collaboration, but I am also comfortable making decisions, solving problems, and staying hands-on when the work needs it. For me, leadership means helping the whole project move forward — not just completing my own task.
+
 <table width="100%">
   <tr>
     <td align="center" width="33%"><strong>🏛️ TECHNOLOGY & ARCHITECTURE</strong><br/><sub>System design · Technical direction</sub></td>
@@ -256,15 +261,19 @@ I like to keep the process clear. It helps everyone understand what is being bui
 
 ---
 
-## **08 — GITHUB ACTIVITY**
+## **08 — LIVE GITHUB METRICS & ACTIVITY**
+
+The contribution dashboard below is generated from GitHub's contribution calendar. A GitHub Actions workflow refreshes the SVG automatically **every six hours**, and it can also be refreshed manually from the Actions tab.
 
 <div align="center">
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=mrfirdosansariofficial&background=FFFFFF&ring=C28E38&fire=E6A64C&currStreakNum=167F9E&sideNums=167F9E&currStreakLabel=527B8A&sideLabels=527B8A&dates=8299A3&stroke=E8E0D2&hide_border=true&border_radius=14" alt="GitHub contribution streak, light theme" />
+<img width="100%" src="https://raw.githubusercontent.com/mrfirdosansariofficial/mrfirdosansariofficial/main/assets/github-metrics.svg" alt="Automatically refreshed GitHub contributions, current streak, and longest streak" />
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mrfirdosansariofficial&bg_color=FFFFFF&color=476C7E&line=28A2B8&point=C28E38&area_color=E4F5F3&area=true&hide_border=true&custom_title=MY%20GITHUB%20ACTIVITY&radius=14" alt="GitHub activity graph, light theme" />
 
 </div>
+
+**Live profile views:** The profile-view counter at the top is a separate visitor counter and updates when the badge is requested. Contribution totals and streaks are recalculated by the scheduled GitHub Actions workflow.
 
 ## **09 — CONTRIBUTION SNAKE**
 
