@@ -1,250 +1,296 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF1C9,28:9BD4E8,62:73C8BC,100:F7E7C5&height=255&section=header&text=FIRDOS%20ANSARI&fontSize=54&fontColor=173F56&fontAlignY=35&desc=TECHNOLOGY%20LEADER%20%7C%20SENIOR%20SOFTWARE%20ENGINEER&descSize=17&descColor=234F65&descAlignY=58&animation=fadeIn" alt="Firdos Ansari — executive engineering profile" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF0A8,22:7BDAD1,48:69B7EE,74:A4A0EF,100:FFC98B&height=255&section=header&text=FIRDOS%20ANSARI&fontSize=56&fontColor=153E5B&fontAlignY=35&desc=TECHNOLOGY%20LEADER%20%7C%20SENIOR%20SOFTWARE%20ENGINEER&descSize=17&descColor=214E68&descAlignY=58&animation=fadeIn" alt="Firdos Ansari — professional engineering profile" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=750&color=1689A8&center=true&vCenter=true&width=920&lines=7.5%2B+YEARS+OF+PROFESSIONAL+EXPERIENCE;TECHNOLOGY+LEADERSHIP+%26+SYSTEM+ARCHITECTURE;AI+%26+ADVANCED+FULL+STACK+ENGINEERING;SCALABLE+WEB+%7C+MOBILE+%7C+BACKEND+%7C+CLOUD;ENGINEERING+RELIABLE+DIGITAL+SOLUTIONS" alt="Animated professional headline" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=700&color=147F9E&center=true&vCenter=true&width=900&lines=7.5%2B+YEARS+OF+PROFESSIONAL+EXPERIENCE;TECHNOLOGY+LEADERSHIP+%26+SYSTEM+DESIGN;AI+%26+FULL+STACK+ENGINEERING;WEB+%7C+MOBILE+%7C+BACKEND+%7C+CLOUD;FROM+IDEA+TO+PRODUCTION-READY+SOFTWARE" alt="Animated engineering headline" />
 
 <p>
-  <img src="https://img.shields.io/badge/7.5%2B%20YEARS-EXPERIENCE-C39A45?style=for-the-badge&labelColor=FFF4D8" alt="7.5+ years experience" />
-  <img src="https://img.shields.io/badge/TECHNOLOGY-LEADERSHIP-338AA8?style=for-the-badge&labelColor=EAF7FB" alt="Technology leadership" />
-  <img src="https://img.shields.io/badge/AI%20%26-FULL%20STACK-419C8D?style=for-the-badge&labelColor=EAF8F3" alt="AI and full stack" />
-  <a href="https://github.com/mrfirdosansariofficial?tab=followers"><img src="https://img.shields.io/github/followers/mrfirdosansariofficial?style=for-the-badge&logo=github&label=FOLLOWERS&color=6B9EB4&labelColor=EDF5F8" alt="GitHub followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mrfirdosansariofficial&style=for-the-badge&color=168BA5&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/badge/EXPERIENCE-7.5%2B%20YEARS-C58E35?style=for-the-badge&labelColor=FFF1CC" alt="7.5+ years experience" />
+  <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20ENGINEERING-198A78?style=for-the-badge&labelColor=E4F7F1" alt="AI and engineering" />
+  <a href="https://github.com/mrfirdosansariofficial?tab=followers"><img src="https://img.shields.io/github/followers/mrfirdosansariofficial?style=for-the-badge&label=FOLLOWERS&color=398FB4&labelColor=EAF6FB" alt="GitHub followers" /></a>
 </p>
 
 <p>
-  <a href="https://github.com/mrfirdosansariofficial?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20ENGINEERING%20WORK-237F9D?style=for-the-badge&logo=github&logoColor=white" alt="Explore engineering work" /></a>
-  <a href="https://wa.me/919051168039?text=Hello%20Firdos%2C%20I%20would%20like%20to%20discuss%20a%20project%20or%20professional%20opportunity."><img src="https://img.shields.io/badge/CHAT%20ON-WHATSAPP-249B72?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Chat with Firdos on WhatsApp" /></a>
+  <a href="https://github.com/mrfirdosansariofficial?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-247FA0?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work" /></a>
+  <a href="https://wa.me/919051168039?text=Hello%20Firdos%2C%20I%20would%20like%20to%20discuss%20a%20project%20or%20professional%20opportunity."><img src="https://img.shields.io/badge/CHAT%20ON-WHATSAPP-23996F?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Chat on WhatsApp" /></a>
+  <a href="mailto:mrfirdosansariofficial@gmail.com?subject=Project%20or%20Professional%20Enquiry"><img src="https://img.shields.io/badge/EMAIL-ME-C28E38?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
 </p>
 
 </div>
 
 ---
 
-## **01 / EXECUTIVE ENGINEERING PROFILE**
+## **01 — A LITTLE ABOUT ME**
 
-### **Firdos Ansari**
-**Technology Leader** &nbsp;·&nbsp; **Senior Software Engineer** &nbsp;·&nbsp; **AI & Full Stack Engineering**
+Hi, I'm **Firdos Ansari**. I’m a **Technology Leader and Senior Software Engineer** with **7.5+ years of professional experience** across software development, technology operations, and digital product work.
 
-With **7.5+ years of professional experience**, I work across software engineering, technology operations, and digital product development. I focus on translating complex requirements into **secure, maintainable, high-performance, and scalable software systems**.
+I enjoy taking an idea, understanding the problem behind it, and turning it into software people can actually use. My work spans **software architecture, full-stack development, mobile apps, backend systems, cloud infrastructure, and practical AI integration**.
 
-My approach combines **technical architecture, hands-on engineering, product thinking, and operational execution** to deliver practical solutions built for reliability and long-term growth.
+I’m comfortable looking at both the bigger picture and the details that make a product dependable: how the system is structured, how the APIs behave, how data is handled, how the application performs, and how it will be maintained after launch.
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center" width="33%"><strong>TECHNOLOGY LEADERSHIP</strong><br/><sub>Architecture · Engineering Direction · Delivery</sub></td>
-    <td align="center" width="33%"><strong>SOFTWARE ENGINEERING</strong><br/><sub>Web · Mobile · Backend · APIs</sub></td>
-    <td align="center" width="33%"><strong>AI & INTELLIGENT SYSTEMS</strong><br/><sub>AI Integration · Automation · Agents</sub></td>
+    <td align="center" width="33%"><strong>🏛️ TECHNOLOGY & ARCHITECTURE</strong><br/><sub>System design · Technical direction</sub></td>
+    <td align="center" width="33%"><strong>⚙️ HANDS-ON ENGINEERING</strong><br/><sub>Web · Mobile · Backend · APIs</sub></td>
+    <td align="center" width="33%"><strong>🤖 AI & AUTOMATION</strong><br/><sub>Useful integrations · Workflows</sub></td>
   </tr>
 </table>
 
-> **BUILD WITH PURPOSE. ARCHITECT FOR SCALE. ENGINEER FOR RELIABILITY.**
+---
 
+## **02 — WHAT I WORK WITH**
 
+I work across the product lifecycle, from technical planning and architecture to implementation, deployment, and ongoing improvement.
 
-## **02 / WORK WITH ME — INDIA & INTERNATIONAL**
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>🏛️ SOFTWARE DESIGN</h3>
+      <strong>Architecture & System Thinking</strong><br/>
+      <sub>System design · APIs · Data modelling · Technical planning</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🚀 PRODUCT DEVELOPMENT</h3>
+      <strong>Web, Mobile & Backend</strong><br/>
+      <sub>New applications · SaaS · Platforms · Admin systems</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🤖 AI & AUTOMATION</h3>
+      <strong>Intelligent Product Features</strong><br/>
+      <sub>AI integrations · Agents · Automated workflows</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>☁️ CLOUD & DEVOPS</h3>
+      <strong>Deployment & Infrastructure</strong><br/>
+      <sub>Linux · Ubuntu · Nginx · PM2 · Hosting</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🔐 SECURITY & QUALITY</h3>
+      <strong>Reliable Application Engineering</strong><br/>
+      <sub>Authentication · Validation · Testing · Secure APIs</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>⚡ PERFORMANCE & SCALE</h3>
+      <strong>Optimization & Maintainability</strong><br/>
+      <sub>Efficient queries · Caching · Monitoring · Refactoring</sub>
+    </td>
+  </tr>
+</table>
 
-### **FROM FIRST IDEA TO A DEPLOYED DIGITAL PRODUCT**
+---
 
-I welcome conversations with **startups, founders, businesses, agencies, and international clients** looking for an engineering partner to plan, build, improve, or scale digital products.
+## **03 — WORK WITH ME**
 
-<table>
+### **From a first idea to a complete working application**
+
+I’m open to working with **startups, founders, businesses, agencies, and clients in India and internationally**. The engagement can be small and focused or a complete product build, depending on what the work needs.
+
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <strong>✦ ENGAGEMENT MODELS</strong>
+      <strong>💼 WAYS WE CAN WORK TOGETHER</strong>
       <ul>
-        <li><strong>Freelance</strong> — focused development and specialist assignments.</li>
-        <li><strong>Contract</strong> — fixed-scope, milestone-based, or ongoing contracts.</li>
-        <li><strong>Full-time</strong> — long-term engineering and technology roles.</li>
-        <li><strong>Part-time</strong> — flexible, scheduled engineering support.</li>
-        <li><strong>Retainer & consulting</strong> — continuous technical guidance and delivery.</li>
+        <li><strong>Freelance projects</strong> — defined tasks or complete deliverables.</li>
+        <li><strong>Contract work</strong> — fixed-scope, milestone-based, or ongoing.</li>
+        <li><strong>Full-time roles</strong> — long-term engineering opportunities.</li>
+        <li><strong>Part-time work</strong> — flexible development support.</li>
+        <li><strong>Consulting / retainer</strong> — ongoing technical guidance.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <strong>✦ CLIENT & DELIVERY SCOPE</strong>
+      <strong>🌍 CLIENTS & COLLABORATION</strong>
       <ul>
-        <li><strong>India-based clients</strong> and <strong>international clients</strong>.</li>
-        <li>Remote collaboration across locations and time zones.</li>
-        <li>New product development and existing product enhancement.</li>
-        <li>Startup MVPs, business platforms, and custom software.</li>
-        <li>Individual assignments or end-to-end project delivery.</li>
+        <li>Clients and teams across <strong>India</strong>.</li>
+        <li><strong>International clients</strong> and remote engagements.</li>
+        <li>Startups, growing businesses, and agencies.</li>
+        <li>New products, existing applications, and technical upgrades.</li>
+        <li>Short assignments or end-to-end delivery.</li>
       </ul>
     </td>
   </tr>
 </table>
 
-### **WHAT I CAN HELP BUILD**
+### **WHAT I CAN BUILD OR HELP WITH**
 
-- **New apps from scratch:** product requirements, technical planning, architecture, and development foundations.
-- **Web applications:** responsive websites, SaaS platforms, portals, and business dashboards.
-- **Mobile applications:** React Native apps for Android and iOS, with API and backend integration.
-- **Backend systems:** REST APIs, authentication, databases, admin panels, and integrations.
-- **AI-enabled products:** practical AI integrations, intelligent workflows, and automation features.
-- **Existing product work:** new features, bug fixing, refactoring, performance improvements, and maintenance.
-- **Delivery & deployment:** testing support, server setup, deployment, and release preparation.
+- **An app from scratch:** requirements, architecture, UI implementation, backend, APIs, database, testing, and deployment planning.
+- **Web products:** business websites, dashboards, portals, SaaS applications, and marketplaces.
+- **Mobile apps:** React Native applications for Android and iOS.
+- **Backend platforms:** APIs, authentication, database design, admin panels, and third-party integrations.
+- **AI features:** AI integrations, assistant workflows, automation, and intelligent product capabilities.
+- **Existing software:** bug fixes, new features, refactoring, performance improvements, and maintenance.
+- **Deployment:** server configuration, application hosting, release preparation, and handover.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2300&pause=700&color=B58A46&center=true&vCenter=true&width=850&lines=FREELANCE+%E2%80%A2+CONTRACT+%E2%80%A2+FULL-TIME+%E2%80%A2+PART-TIME;FROM-SCRATCH+APP+DEVELOPMENT+%E2%80%A2+PRODUCT+ENGINEERING;INDIA+%E2%80%A2+INTERNATIONAL+CLIENTS+%E2%80%A2+REMOTE+COLLABORATION" alt="Animated engagement options and client reach" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=14&duration=2400&pause=650&color=147F9E&center=true&vCenter=true&width=780&lines=FREELANCE+%7C+CONTRACT+%7C+FULL-TIME;PART-TIME+%7C+NEW+APP+DEVELOPMENT;INDIA+%7C+INTERNATIONAL+CLIENTS" alt="Ways to work together" />
 </p>
 
-**Have a project, product idea, role, or client requirement?** Share the scope, goals, expected timeline, and preferred engagement model. We can discuss a practical approach.
-
 <p align="center">
-  <a href="https://wa.me/919051168039?text=Hello%20Firdos%2C%20I%20would%20like%20to%20discuss%20a%20project%20or%20professional%20opportunity."><img src="https://img.shields.io/badge/START%20A%20CONVERSATION-CHAT%20ON%20WHATSAPP-249B72?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Start a WhatsApp conversation" /></a>
-  <a href="mailto:mrfirdosansariofficial@gmail.com?subject=Project%20or%20Professional%20Enquiry"><img src="https://img.shields.io/badge/SEND%20A-PROJECT%20ENQUIRY-C39A45?style=for-the-badge&logo=gmail&logoColor=white" alt="Send a project enquiry by email" /></a>
+  <a href="https://wa.me/919051168039?text=Hello%20Firdos%2C%20I%20have%20a%20project%20or%20professional%20opportunity%20to%20discuss."><img src="https://img.shields.io/badge/DISCUSS%20A%20PROJECT-CHAT%20ON%20WHATSAPP-23996F?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Discuss a project on WhatsApp" /></a>
+  <a href="mailto:mrfirdosansariofficial@gmail.com?subject=Project%20or%20Professional%20Enquiry"><img src="https://img.shields.io/badge/SEND%20AN-EMAIL%20ENQUIRY-C28E38?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email enquiry" /></a>
 </p>
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2400&pause=650&color=6C9FB0&center=true&vCenter=true&width=820&lines=ARCHITECTURE+%E2%80%A2+ENGINEERING+%E2%80%A2+DELIVERY" alt="Animated engineering section divider" />
-</p>
-
-## **03 / TECHNOLOGY ECOSYSTEM**
+## **04 — TECHNOLOGY STACK**
 
 <div align="center">
 
-**FRONTEND & EXPERIENCE ENGINEERING**
+**FRONTEND & WEB**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=light&perline=7" alt="HTML CSS JavaScript TypeScript React Next.js Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=light&perline=7" alt="Frontend technologies" />
 
 **BACKEND & API ENGINEERING**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,java,spring&theme=light&perline=7" alt="Node.js Express NestJS Java Spring" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,java,spring&theme=light&perline=7" alt="Backend technologies" />
 
-**DATABASE & DATA ENGINEERING**
+**DATABASE & DATA**
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis&theme=light&perline=7" alt="MongoDB MySQL PostgreSQL Redis" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis&theme=light&perline=7" alt="Database technologies" />
 
-**MOBILE, CLOUD & DEVELOPER TOOLING**
+**MOBILE, CLOUD & TOOLS**
 
-<img src="https://skillicons.dev/icons?i=react,android,linux,ubuntu,nginx,docker,git,github,vscode,postman,cloudflare&theme=light&perline=6" alt="React Native Android Linux Ubuntu Nginx Docker Git GitHub VS Code Postman Cloudflare" />
+<img src="https://skillicons.dev/icons?i=react,android,linux,ubuntu,nginx,docker,git,github,vscode,postman,cloudflare&theme=light&perline=6" alt="Mobile, cloud and developer tools" />
 
 </div>
 
-**ADDITIONAL ENGINEERING CAPABILITIES**
+**Also worked with:** REST APIs · JWT authentication · Prisma ORM · MongoDB Atlas · Nginx · PM2 · Ubuntu VPS · Cloudinary · ImageKit · CDN · Cloudflare · SEO · Performance optimization.
 
-`TypeScript` · `JavaScript` · `REST APIs` · `JWT Authentication` · `Prisma ORM` · `MongoDB Atlas` · `Nginx` · `PM2` · `Ubuntu VPS` · `Cloudinary` · `ImageKit` · `CDN` · `Cloudflare` · `SEO` · `Performance Optimization`
+---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2400&pause=650&color=6C9FB0&center=true&vCenter=true&width=820&lines=AI+INTEGRATION+%E2%80%A2+INTELLIGENT+AUTOMATION+%E2%80%A2+PRODUCT+ENGINEERING" alt="Animated engineering section divider" />
-</p>
+## **05 — SELECTED PROJECTS**
 
-## **04 / AI, AUTOMATION & INTELLIGENT SYSTEMS**
+These are two projects I can point to publicly. I’ve kept the descriptions focused on what each repository actually demonstrates.
 
-I explore practical applications of artificial intelligence that improve products, workflows, and engineering productivity, with an emphasis on **useful capabilities, dependable integration, and thoughtful system design**.
-
-<table>
-  <tr>
-    <td width="50%"><strong>AI-ENABLED APPLICATIONS</strong><br/><sub>Intelligent capabilities integrated into web, mobile, and software products.</sub></td>
-    <td width="50%"><strong>INTELLIGENT AUTOMATION</strong><br/><sub>Agent-oriented workflows, task automation, and productivity systems.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><strong>AI-ASSISTED ENGINEERING</strong><br/><sub>AI tools for development, analysis, and technical problem-solving.</sub></td>
-    <td width="50%"><strong>PRIVACY-AWARE DESIGN</strong><br/><sub>Local-first concepts and considered data-handling approaches.</sub></td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2400&pause=650&color=6C9FB0&center=true&vCenter=true&width=820&lines=DISCOVER+%E2%80%A2+DESIGN+%E2%80%A2+BUILD+%E2%80%A2+VALIDATE+%E2%80%A2+SHIP" alt="Animated engineering section divider" />
-</p>
-
-## **05 / SELECTED ENGINEERING PROJECTS**
-
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>✦ Pilot-Cv</h3>
-      <strong>AI-POWERED RESUME & CV PLATFORM</strong>
-      <p>A professional resume platform focused on AI-assisted resume generation, CV parsing, premium templates, and career-focused workflows.</p>
-      <p><img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/AI%20WORKFLOWS-C39A45?style=flat-square" alt="AI workflows" /></p>
+      <h3>📄 PILOT-CV</h3>
+      <strong>AI-ASSISTED RESUME & CV PLATFORM</strong>
+      <p>A professional resume and CV project focused on resume generation, CV parsing, templates, and career-related workflows.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/AI%20WORKFLOWS-C28E38?style=flat-square" alt="AI workflows" />
+      </p>
       <a href="https://github.com/mrfirdosansariofficial/Pilot-Cv"><strong>VIEW PROJECT →</strong></a>
     </td>
     <td width="50%" valign="top">
-      <h3>✦ Blueprint Studio</h3>
+      <h3>🏗️ BLUEPRINT STUDIO</h3>
       <strong>INTERACTIVE 3D ARCHITECTURAL VISUALIZER</strong>
-      <p>A 3D architectural blueprint visualizer with dual-floor views, transparency modes, and interactive 360-degree controls.</p>
-      <p><img src="https://img.shields.io/badge/NEXT.JS%2015-2785A0?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" /> <img src="https://img.shields.io/badge/THREE.JS-718FA0?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" /> <img src="https://img.shields.io/badge/REACT%20THREE%20FIBER-369BA5?style=flat-square" alt="React Three Fiber" /></p>
+      <p>A Next.js-based 3D blueprint visualizer with dual-floor views, transparency modes, and interactive 360-degree controls.</p>
+      <p>
+        <img src="https://img.shields.io/badge/NEXT.JS%2015-2785A0?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
+        <img src="https://img.shields.io/badge/THREE.JS-718FA0?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+        <img src="https://img.shields.io/badge/REACT%20THREE%20FIBER-369BA5?style=flat-square" alt="React Three Fiber" />
+      </p>
       <a href="https://github.com/mrfirdosansariofficial/Blueprint-Studio-Frontend"><strong>VIEW PROJECT →</strong></a>
     </td>
   </tr>
 </table>
 
-<p align="center"><a href="https://github.com/mrfirdosansariofficial?tab=repositories"><strong>VIEW ALL PUBLIC REPOSITORIES →</strong></a></p>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2400&pause=650&color=6C9FB0&center=true&vCenter=true&width=820&lines=SECURITY+%E2%80%A2+PERFORMANCE+%E2%80%A2+RELIABILITY+%E2%80%A2+SCALABILITY" alt="Animated engineering section divider" />
+  <a href="https://github.com/mrfirdosansariofficial?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MORE%20PROJECTS-247FA0?style=for-the-badge&logo=github&logoColor=white" alt="Explore more projects" /></a>
 </p>
 
-## **06 / ENGINEERING DISCIPLINES**
+---
 
-| **DOMAIN** | **ENGINEERING PRIORITY** |
-|:--|:--|
-| **Software Architecture** | Modular design, scalability, maintainability |
-| **Full Stack Engineering** | Modern frontend, backend services, API ecosystems |
-| **Mobile Engineering** | React Native, TypeScript, cross-platform UX |
-| **API & Security** | REST services, authentication, integration boundaries |
-| **Data Engineering** | Database modelling, query design, data management |
-| **Infrastructure & DevOps** | Linux, Ubuntu, Nginx, PM2, deployment reliability |
-| **AI Engineering** | AI integrations, automation, intelligent workflows |
+## **06 — HOW I APPROACH A PROJECT**
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2400&pause=650&color=6C9FB0&center=true&vCenter=true&width=820&lines=CONSISTENCY+%E2%80%A2+LEARNING+%E2%80%A2+CONTINUOUS+IMPROVEMENT" alt="Animated engineering section divider" />
-</p>
+I like to keep the process clear. It helps everyone understand what is being built, what comes next, and what “done” should look like.
 
-## **07 / GITHUB PERFORMANCE & ACTIVITY**
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <h3>01 · UNDERSTAND</h3>
+      <strong>Start with the problem</strong><br/>
+      <sub>Users, requirements, constraints, goals, and expected outcomes.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>02 · PLAN</h3>
+      <strong>Agree on the route</strong><br/>
+      <sub>Scope, milestones, priorities, delivery plan, and trade-offs.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>03 · ARCHITECT</h3>
+      <strong>Design the foundation</strong><br/>
+      <sub>System boundaries, data models, APIs, and technology choices.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>04 · BUILD</h3>
+      <strong>Develop in clear steps</strong><br/>
+      <sub>Readable code, useful features, and reliable integrations.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>05 · VALIDATE</h3>
+      <strong>Check the details</strong><br/>
+      <sub>Functionality, edge cases, performance, and security basics.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>06 · DELIVER</h3>
+      <strong>Prepare for real use</strong><br/>
+      <sub>Deployment, handover, documentation, and next steps.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## **07 — A FEW THINGS I CARE ABOUT**
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top"><strong>✨ SIMPLE USER EXPERIENCES</strong><br/><sub>Making software clear, useful, and comfortable to work with.</sub></td>
+    <td width="33%" valign="top"><strong>🏛️ SOUND ARCHITECTURE</strong><br/><sub>Choosing structures that are practical to extend and maintain.</sub></td>
+    <td width="33%" valign="top"><strong>⚙️ BACKEND RELIABILITY</strong><br/><sub>Building APIs and data flows that behave predictably.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><strong>⚡ PERFORMANCE</strong><br/><sub>Paying attention to speed, resource use, and responsiveness.</sub></td>
+    <td width="33%" valign="top"><strong>🤖 PRACTICAL AI</strong><br/><sub>Using AI where it solves a real problem or improves a workflow.</sub></td>
+    <td width="33%" valign="top"><strong>📚 CONTINUOUS LEARNING</strong><br/><sub>Testing ideas, learning from the work, and improving over time.</sub></td>
+  </tr>
+</table>
+
+---
+
+## **08 — GITHUB ACTIVITY**
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mrfirdosansariofficial&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=FFFFFF&title_color=237F9D&text_color=4D6B7B&icon_color=C39A45&hide_border=true&border_radius=14" alt="GitHub statistics in a light palette" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mrfirdosansariofficial&background=FFFFFF&ring=C39A45&fire=E4A84D&currStreakNum=237F9D&sideNums=237F9D&currStreakLabel=568397&sideLabels=568397&dates=8AA2AE&stroke=E8E1D5&hide_border=true&border_radius=14" alt="GitHub contribution streak in a light palette" />
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=mrfirdosansariofficial&background=FFFFFF&ring=C28E38&fire=E6A64C&currStreakNum=167F9E&sideNums=167F9E&currStreakLabel=527B8A&sideLabels=527B8A&dates=8299A3&stroke=E8E0D2&hide_border=true&border_radius=14" alt="GitHub contribution streak, light theme" />
 
-<img width="58%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrfirdosansariofficial&layout=compact&langs_count=8&bg_color=FFFFFF&title_color=237F9D&text_color=4D6B7B&hide_border=true&border_radius=14" alt="Most used programming languages" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mrfirdosansariofficial&bg_color=FFFFFF&color=476C7E&line=28A2B8&point=C28E38&area_color=E4F5F3&area=true&hide_border=true&custom_title=MY%20GITHUB%20ACTIVITY&radius=14" alt="GitHub activity graph, light theme" />
 
 </div>
 
+## **09 — CONTRIBUTION SNAKE**
+
 <div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mrfirdosansariofficial&bg_color=FFFFFF&color=527487&line=2C9DB7&point=C39A45&area_color=E4F4F3&area=true&hide_border=true&custom_title=ENGINEERING%20ACTIVITY&radius=14" alt="GitHub contribution activity graph in a light palette" />
+<img src="https://raw.githubusercontent.com/mrfirdosansariofficial/mrfirdosansariofficial/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation" />
 </div>
 
-## **08 / CONTRIBUTION SNAKE**
+---
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/mrfirdosansariofficial/mrfirdosansariofficial/output/github-contribution-grid-snake.svg" width="100%" alt="Light GitHub contribution snake animation" />
-</div>
+## **10 — LET'S TALK**
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2400&pause=650&color=6C9FB0&center=true&vCenter=true&width=820&lines=BUILD+BETTER+SYSTEMS+%E2%80%A2+CREATE+USEFUL+PRODUCTS+%E2%80%A2+KEEP+INNOVATING" alt="Animated engineering section divider" />
-</p>
+If you have a product idea, a project to deliver, an existing application to improve, or a role that fits my experience, I’d be glad to hear about it.
 
-## **09 / CURRENT ENGINEERING PRIORITIES**
-
-- **SCALABLE ARCHITECTURE** — engineering systems that remain maintainable as requirements grow.
-- **AI-POWERED PRODUCTS** — developing useful intelligent capabilities and automation.
-- **MODERN APPLICATIONS** — delivering polished web and mobile experiences.
-- **BACKEND EXCELLENCE** — secure APIs, reliable integrations, and efficient data access.
-- **INFRASTRUCTURE & DELIVERY** — robust deployment and operational practices.
-- **CONTINUOUS IMPROVEMENT** — learning, experimenting, and refining engineering craft.
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2200&pause=700&color=C39A45&center=true&vCenter=true&width=820&lines=FREELANCE+PROJECTS+%E2%80%A2+CONTRACT+ENGAGEMENTS;FULL-TIME+%E2%80%A2+PART-TIME+%E2%80%A2+CONSULTING;INDIA+%26+INTERNATIONAL+CLIENT+COLLABORATIONS" alt="Animated professional availability and collaboration message" />
-</p>
-
-## **10 / PROFESSIONAL CONTACT**
+**Open to freelance, contract, full-time, and part-time opportunities — working with clients in India and internationally.**
 
 <div align="center">
 
-**For freelance projects, contract assignments, full-time or part-time roles, and client enquiries from India or abroad:**
-
-<a href="https://wa.me/919051168039?text=Hello%20Firdos%2C%20I%20would%20like%20to%20discuss%20a%20project%20or%20professional%20opportunity."><img src="https://img.shields.io/badge/CHAT%20ON-WHATSAPP-249B72?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Chat with Firdos on WhatsApp" /></a>
-<a href="mailto:mrfirdosansariofficial@gmail.com"><img src="https://img.shields.io/badge/EMAIL-mrfirdosansariofficial%40gmail.com-C18D3D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Firdos Ansari" /></a>
-<a href="https://github.com/mrfirdosansariofficial"><img src="https://img.shields.io/badge/GITHUB-mrfirdosansariofficial-3989A6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+<a href="https://wa.me/919051168039?text=Hello%20Firdos%2C%20I%20would%20like%20to%20discuss%20a%20project%20or%20professional%20opportunity."><img src="https://img.shields.io/badge/WHATSAPP-LET'S%20TALK-23996F?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Open WhatsApp chat" /></a>
+<a href="mailto:mrfirdosansariofficial@gmail.com?subject=Project%20or%20Professional%20Enquiry"><img src="https://img.shields.io/badge/EMAIL-SEND%20AN%20ENQUIRY-C28E38?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email enquiry" /></a>
 
 <br/><br/>
 
-### **LET'S ENGINEER WHAT'S NEXT.**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF0A8,22:7BDAD1,48:69B7EE,74:A4A0EF,100:FFC98B&height=165&section=footer&fontColor=153E5B&animation=fadeIn" alt="Bright animated portfolio footer" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF1C9,28:9BD4E8,62:73C8BC,100:F7E7C5&height=160&section=footer&fontColor=173F56&animation=fadeIn" alt="Light luxury animated footer" />
+### **THANKS FOR STOPPING BY — HAVE A GOOD ONE!**
 
-<sub>**FREELANCE · CONTRACT · FULL-TIME · PART-TIME · INDIA & INTERNATIONAL CLIENTS**</sub>
+<sub>Curiosity · Clear thinking · Thoughtful engineering · Continuous improvement</sub>
 
 </div>
