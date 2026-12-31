@@ -295,7 +295,24 @@ If you have a product idea, a project to deliver, an existing application to imp
 <a href="mailto:mrfirdosansariofficial@gmail.com?subject=Project%20or%20Professional%20Enquiry"><img src="https://img.shields.io/badge/EMAIL-SEND%20AN%20ENQUIRY-C28E38?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email enquiry" /></a>
 
 <br/><br/>
+---
 
+## © Copyright & Original Work
+
+**Copyright © 2026 Firdos Ansari. All Rights Reserved.**
+
+The original portfolio content, custom visual composition,
+dashboard artwork and profile-specific design materials
+are proprietary works.
+
+Unauthorized reproduction, redistribution, modification
+or commercial reuse is not permitted without prior
+written permission.
+
+**Legal notices:** [LICENSE](./LICENSE) · [COPYRIGHT.md](./COPYRIGHT.md)
+
+Third-party assets remain subject to their respective
+owners' licenses and terms.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF0A8,22:7BDAD1,48:69B7EE,74:A4A0EF,100:FFC98B&height=165&section=footer&fontColor=153E5B&animation=fadeIn" alt="Bright animated portfolio footer" />
 
 ### **THANKS FOR STOPPING BY — HAVE A GOOD ONE!**
