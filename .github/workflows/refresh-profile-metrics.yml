@@ -1,0 +1,149 @@
+name: Refresh GitHub Profile Metrics
+
+on:
+  schedule:
+    # Refresh every six hours. GitHub scheduled workflows use UTC.
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-github-profile-metrics
+  cancel-in-progress: false
+
+jobs:
+  refresh-metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate live GitHub contribution dashboard
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const login = "mrfirdosansariofficial";
+
+            const to = new Date();
+            const from = new Date(to.getTime() - 365 * 24 * 60 * 60 * 1000);
+
+            const query = `
+              query($login: String!, $from: DateTime!, $to: DateTime!) {
+                user(login: $login) {
+                  contributionsCollection(from: $from, to: $to) {
+                    contributionCalendar {
+                      totalContributions
+                      weeks {
+                        contributionDays {
+                          date
+                          contributionCount
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            `;
+
+            const response = await github.graphql(query, {
+              login,
+              from: from.toISOString(),
+              to: to.toISOString()
+            });
+
+            const user = response.user;
+            if (!user) throw new Error(`GitHub user ${login} was not found.`);
+
+            const calendar = user.contributionsCollection.contributionCalendar;
+            const days = calendar.weeks
+              .flatMap(week => week.contributionDays)
+              .sort((a, b) => a.date.localeCompare(b.date));
+
+            const total = calendar.totalContributions;
+
+            // Current streak: count backwards from today, or yesterday when
+            // there has not yet been a contribution today.
+            let currentStreak = 0;
+            let cursor = days.length - 1;
+            if (cursor >= 0 && days[cursor].contributionCount === 0) cursor--;
+            while (cursor >= 0 && days[cursor].contributionCount > 0) {
+              currentStreak++;
+              cursor--;
+            }
+
+            // Longest consecutive run of days with at least one contribution.
+            let longestStreak = 0;
+            let run = 0;
+            for (const day of days) {
+              if (day.contributionCount > 0) {
+                run++;
+                if (run > longestStreak) longestStreak = run;
+              } else {
+                run = 0;
+              }
+            }
+
+            const esc = value => String(value).replace(/[&<>"']/g, ch => ({
+              "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&apos;"
+            }[ch]));
+
+            const metrics = [
+              { x: 205, value: total, label: "TOTAL CONTRIBUTIONS", sub: "LAST 365 DAYS", accent: "#238BA6", bg: "#EAF7FA" },
+              { x: 600, value: currentStreak, label: "CURRENT STREAK", sub: "DAYS IN A ROW", accent: "#C28E38", bg: "#FFF6E4" },
+              { x: 995, value: longestStreak, label: "LONGEST STREAK", sub: "LAST 365 DAYS", accent: "#249579", bg: "#EAF7F1" }
+            ];
+
+            const cards = metrics.map(m => `
+              <g filter="url(#shadow)">
+                <rect x="${m.x - 165}" y="94" width="330" height="232" rx="23" fill="#FFFFFF" stroke="#E3ECE9" stroke-width="1.5"/>
+              </g>
+              <circle cx="${m.x}" cy="198" r="78" fill="${m.bg}" stroke="#E1ECEB" stroke-width="2"/>
+              <circle cx="${m.x}" cy="198" r="66" fill="none" stroke="${m.accent}" stroke-width="8" opacity="0.88"/>
+              <circle cx="${m.x}" cy="198" r="55" fill="#FFFFFF" opacity="0.96"/>
+              <circle cx="${m.x}" cy="122" r="6" fill="url(#gold)" stroke="#FFFFFF" stroke-width="2"/>
+              <text x="${m.x}" y="211" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="700" fill="${m.accent}">${esc(m.value)}</text>
+              <text x="${m.x}" y="294" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="1.4" fill="#31596B">${m.label}</text>
+              <text x="${m.x}" y="314" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="1.2" fill="#8A9FA7">${m.sub}</text>
+            `).join("\n");
+
+            const updated = new Date().toISOString().replace("T", " ").replace(/\.\d{3}Z$/, " UTC");
+            const svg = `
+            <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+              <title id="title">GitHub contribution metrics for ${esc(login)}</title>
+              <desc id="desc">${total} contributions in the last 365 days, a current streak of ${currentStreak} days, and a longest streak of ${longestStreak} days. Automatically refreshed by GitHub Actions.</desc>
+              <defs>
+                <linearGradient id="page" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF7"/><stop offset="48%" stop-color="#F2FAFC"/><stop offset="100%" stop-color="#F0FAF5"/></linearGradient>
+                <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E7C16D"/><stop offset="100%" stop-color="#B9852C"/></linearGradient>
+                <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#31566A" flood-opacity="0.10"/></filter>
+              </defs>
+              <rect x="12" y="12" width="1176" height="366" rx="28" fill="url(#page)" stroke="#E1EBE9" stroke-width="2"/>
+              <text x="600" y="55" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#5C7F8E">GITHUB CONTRIBUTION DASHBOARD</text>
+              <path d="M170 77 H1030" stroke="#DDE9E8" stroke-width="2"/>
+              ${cards}
+              <text x="600" y="355" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#78909A">Live GitHub contribution data · Updated ${esc(updated)}</text>
+            </svg>`;
+
+            const path = "assets/github-metrics.svg";
+            let sha;
+            try {
+              const existing = await github.rest.repos.getContent({ owner, repo, path, ref: "main" });
+              sha = existing.data.sha;
+            } catch (error) {
+              if (error.status !== 404) throw error;
+            }
+
+            await github.rest.repos.createOrUpdateFileContents({
+              owner,
+              repo,
+              path,
+              message: "chore: refresh live GitHub contribution metrics",
+              content: Buffer.from(svg.trim() + "\n").toString("base64"),
+              sha,
+              branch: "main"
+            });
+
+            core.info(`Updated live metrics: ${total} contributions, ${currentStreak}-day current streak, ${longestStreak}-day longest streak.`);
+            core.info(`Contribution period: ${from.toISOString()} through ${to.toISOString()}`);
