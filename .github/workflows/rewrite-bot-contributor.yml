@@ -1,0 +1,134 @@
+name: Consolidate Profile Contributor Attribution
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: Type REWRITE-MAIN-HISTORY to confirm the one-time history rewrite
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-github-profile-metrics
+  cancel-in-progress: false
+
+jobs:
+  rewrite-main-history:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out complete main-branch history
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Validate request and identify bot-authored commits
+        id: inspect
+        shell: bash
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          set -euo pipefail
+
+          if [[ "$CONFIRM" != "REWRITE-MAIN-HISTORY" ]]; then
+            echo "::error::Confirmation text did not match. No repository changes were made."
+            exit 1
+          fi
+
+          git fetch origin main
+          ORIGINAL_MAIN_SHA="$(git rev-parse refs/remotes/origin/main)"
+          BOT_EMAIL="41898282+github-actions[bot]@users.noreply.github.com"
+
+          mapfile -t BOT_COMMITS < <(
+            git log "$ORIGINAL_MAIN_SHA" --format='%H%x09%an%x09%ae' \
+              | awk -F '\t' -v email="$BOT_EMAIL" '$3 == email { print $0 }'
+          )
+
+          BOT_COUNT="${#BOT_COMMITS[@]}"
+          if [[ "$BOT_COUNT" -eq 0 ]]; then
+            echo "::error::No commits by the expected GitHub Actions bot identity were found. No rewrite was performed."
+            exit 1
+          fi
+
+          echo "Found $BOT_COUNT commit(s) authored by the metrics automation bot:"
+          printf '%s\n' "${BOT_COMMITS[@]}"
+          echo "original_main_sha=$ORIGINAL_MAIN_SHA" >> "$GITHUB_OUTPUT"
+          echo "bot_commit_count=$BOT_COUNT" >> "$GITHUB_OUTPUT"
+
+      - name: Create a downloadable backup before rewriting history
+        id: backup
+        shell: bash
+        env:
+          ORIGINAL_MAIN_SHA: ${{ steps.inspect.outputs.original_main_sha }}
+        run: |
+          set -euo pipefail
+          BACKUP_PATH="$RUNNER_TEMP/main-before-contributor-cleanup.bundle"
+          git bundle create "$BACKUP_PATH" "$ORIGINAL_MAIN_SHA"
+          git bundle verify "$BACKUP_PATH"
+          echo "backup_path=$BACKUP_PATH" >> "$GITHUB_OUTPUT"
+
+      - name: Upload main-branch backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: main-before-contributor-cleanup
+          path: ${{ steps.backup.outputs.backup_path }}
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Rewrite only the automation bot author identity
+        shell: bash
+        env:
+          ORIGINAL_MAIN_SHA: ${{ steps.inspect.outputs.original_main_sha }}
+          BOT_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          OWNER_NAME: Mr Firdos Ansari
+          OWNER_EMAIL: mrfirdosansariofficial@gmail.com
+        run: |
+          set -euo pipefail
+
+          git checkout -B main "$ORIGINAL_MAIN_SHA"
+
+          FILTER_SCRIPT=$(cat <<'FILTER'
+          if [ "$GIT_AUTHOR_EMAIL" = "$BOT_EMAIL" ]; then
+            export GIT_AUTHOR_NAME="$OWNER_NAME"
+            export GIT_AUTHOR_EMAIL="$OWNER_EMAIL"
+          fi
+          FILTER
+          )
+
+          FILTER_BRANCH_SQUELCH_WARNING=1 git filter-branch --force \
+            --env-filter "$FILTER_SCRIPT" -- main
+
+          REMAINING_BOT_AUTHORS="$(git log main --format='%ae' | grep -Fxc "$BOT_EMAIL" || true)"
+          if [[ "$REMAINING_BOT_AUTHORS" -ne 0 ]]; then
+            echo "::error::Bot author identity remains in main history. Push cancelled."
+            exit 1
+          fi
+
+          OWNER_AUTHOR_COUNT="$(git log main --format='%ae' | grep -Fxc "$OWNER_EMAIL" || true)"
+          echo "Verified: no targeted bot author remains. Owner-attributed commits in main: $OWNER_AUTHOR_COUNT"
+          echo "New main SHA: $(git rev-parse main)"
+
+      - name: Push rewritten main history safely
+        shell: bash
+        env:
+          ORIGINAL_MAIN_SHA: ${{ steps.inspect.outputs.original_main_sha }}
+        run: |
+          set -euo pipefail
+          git push --force-with-lease="refs/heads/main:${ORIGINAL_MAIN_SHA}" \
+            origin refs/heads/main:refs/heads/main
+
+          REMOTE_MAIN_SHA="$(git ls-remote origin refs/heads/main | awk '{print $1}')"
+          LOCAL_MAIN_SHA="$(git rev-parse main)"
+          if [[ "$REMOTE_MAIN_SHA" != "$LOCAL_MAIN_SHA" ]]; then
+            echo "::error::Remote main SHA did not match the rewritten local main SHA."
+            exit 1
+          fi
+
+          echo "Successfully updated main. The output branch and other branches were not changed."
