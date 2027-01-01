@@ -70,7 +70,12 @@ jobs:
         run: |
           set -euo pipefail
           BACKUP_PATH="$RUNNER_TEMP/main-before-contributor-cleanup.bundle"
-          git bundle create "$BACKUP_PATH" "$ORIGINAL_MAIN_SHA"
+          BACKUP_REF="refs/heads/backup/main-before-contributor-cleanup"
+
+          # git bundle requires an advertised ref, not only a raw commit SHA.
+          # Point a temporary local branch to the exact original main commit.
+          git update-ref "$BACKUP_REF" "$ORIGINAL_MAIN_SHA"
+          git bundle create "$BACKUP_PATH" "$BACKUP_REF"
           git bundle verify "$BACKUP_PATH"
           echo "backup_path=$BACKUP_PATH" >> "$GITHUB_OUTPUT"
 
@@ -88,7 +93,7 @@ jobs:
           ORIGINAL_MAIN_SHA: ${{ steps.inspect.outputs.original_main_sha }}
           BOT_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
           OWNER_NAME: Mr Firdos Ansari
-          OWNER_EMAIL: mrfirdosansariofficial@gmail.com
+          OWNER_EMAIL: 256843718+mrfirdosansariofficial@users.noreply.github.com
         run: |
           set -euo pipefail
 
