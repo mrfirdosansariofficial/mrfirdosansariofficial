@@ -135,15 +135,22 @@ jobs:
               if (error.status !== 404) throw error;
             }
 
-            await github.rest.repos.createOrUpdateFileContents({
+                       await github.rest.repos.createOrUpdateFileContents({
               owner,
               repo,
               path,
               message: "chore: refresh live GitHub contribution metrics",
               content: Buffer.from(svg.trim() + "\n").toString("base64"),
               sha,
-              branch: "main"
+              branch: "main",
+              author: {
+                name: "Mr Firdos Ansari",
+                email: "256843718+mrfirdosansariofficial@users.noreply.github.com"
+              },
+              committer: {
+                name: "Mr Firdos Ansari",
+                email: "256843718+mrfirdosansariofficial@users.noreply.github.com"
+              }
             });
-
             core.info(`Updated live metrics: ${total} contributions, ${currentStreak}-day current streak, ${longestStreak}-day longest streak.`);
             core.info(`Contribution period: ${from.toISOString()} through ${to.toISOString()}`);
